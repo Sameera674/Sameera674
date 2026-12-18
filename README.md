@@ -1,9 +1,5 @@
 ## Hi there! 👋 I'm Sameera
 
-🎓 B.Tech student at Mahindra University, Hyderabad  
-🏥 AI Engineer @ **Synfolix** (Healthcare AI)  
-🤖 Passionate about building intelligent systems that solve real-world problems in healthcare
-
 ---
 
 ## 💼 Work Experience
